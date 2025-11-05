@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "username": "testuser1",
+      "password": "password123",
+      "expectedMessage": "Login successful"
+    },
+    {
+      "username": "invaliduser",
+      "password": "wrongpass",
+      "expectedMessage": "Invalid credentials"
+    }
+  ],
+  "products": [
+    {
+      "id": "101",
+      "name": "Laptop",
+      "price": 1200.00
+    },
+    {
+      "id": "102",
+      "name": "Mouse",
+      "price": 25.00
+    }
+  ]
+}
